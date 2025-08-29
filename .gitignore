@@ -1,11 +1,20 @@
-# Python-generated files
+# Byte-compiled / optimized files
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+*.py[cod]
+*$py.class
 
-# Virtual environments
+# Virtual environment
 venv/
 .venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
