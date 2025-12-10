@@ -272,7 +272,7 @@ class ClassFocusApp {
             const scaledH = h * scaleY;
             
             // Draw face bounding box
-            ctx.strokeStyle = '#00ff41';  // Green color like phone cameras
+            ctx.strokeStyle = '#021206ff';  // Green color like phone cameras
             ctx.lineWidth = 3;
             ctx.setLineDash([]);
             
@@ -301,7 +301,7 @@ class ClassFocusApp {
     
     drawCornerMarkers(ctx, x, y, width, height) {
         const cornerSize = 20;
-        ctx.strokeStyle = '#00ff41';
+        ctx.strokeStyle = '#021206ff';
         ctx.lineWidth = 4;
         
         // Top-left corner
